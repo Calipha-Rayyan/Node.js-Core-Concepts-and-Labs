@@ -1,0 +1,38 @@
+{
+  "eventCounts": {
+    "user-login": 2,
+    "user-logout": 1,
+    "user-purchase": 2,
+    "profile-update": 1,
+    "user-bookmark": 2
+  },
+  "userStatus": {
+    "Rayyan": {
+      "loggedIn": false,
+      "purchases": [
+        "Node.js Course"
+      ],
+      "bookmarks": [
+        "JavaScript Tips"
+      ],
+      "profile": {
+        "city": "Karachi"
+      }
+    },
+    "Ali": {
+      "loggedIn": true,
+      "purchases": [
+        "Express Guide"
+      ],
+      "bookmarks": [
+        "Backend Notes"
+      ],
+      "profile": {}
+    }
+  },
+  "login": 14,
+  "purchase": 16,
+  "profileUpdate": 6,
+  "bookmark": 12,
+  "logout": 10
+}
